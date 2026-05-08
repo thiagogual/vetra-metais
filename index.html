@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VETRA — Metais Sanitários Premium</title>
+  <meta name="description" content="Transforme sua casa em um lar que impressiona. Metais sanitários premium com garantia de 10 anos. Frete grátis acima de R$500.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ====== PROMO BAR ====== -->
+  <div class="promo-bar">
+    <span>🚚 Frete Grátis em compras acima de R$500</span> · <span>💳 Parcelamento em até 10x sem juros</span> · <a href="#produtos">Aproveitar</a>
+  </div>
+
+  <!-- ====== NAVBAR ====== -->
+  <nav class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="logo">VETRA<span>.</span></a>
+
+      <div class="nav-links">
+        <a href="shop.html" class="nav-link">Loja</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#contato" class="nav-link">Contato</a>
+        <a href="wishlist.html" class="nav-link">Lista de Desejos</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="cart-btn" onclick="openCart()" aria-label="Carrinho">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M6 6h15l-1.5 9h-12L6 6zm0 0L5 3H2m4 3l1.5 9m9.5 0v0a2 2 0 11-4 0m4 0v0a2 2 0 11-4 0"/>
+          </svg>
+          <span class="cart-count" style="display:none;">0</span>
+        </button>
+        <button class="mobile-toggle" onclick="toggleMobileMenu()" aria-label="Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 12h18M3 6h18M3 18h18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====== MOBILE MENU ====== -->
+  <div class="mobile-menu">
+    <button class="mobile-menu__close" onclick="closeMobileMenu()">×</button>
+    <div class="mobile-menu__links">
+      <a href="shop.html" onclick="closeMobileMenu()">Loja</a>
+      <a href="#sobre" onclick="closeMobileMenu()">Sobre</a>
+      <a href="#contato" onclick="closeMobileMenu()">Contato</a>
+      <a href="wishlist.html" onclick="closeMobileMenu()">Lista de Desejos</a>
+    </div>
+  </div>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero">
+    <div class="hero__bg">
+      <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1920&q=80" alt="Cozinha luxuosa com metais sanitários premium">
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+      <p class="caption">Metais Sanitários Premium</p>
+      <h1 class="display-xl">Transforme sua casa em um lar que impressiona</h1>
+      <p class="body-lg">Metais sanitários selecionados com acabamentos que duram décadas. Design que conversa com arquitetura. Qualidade que construtores confiam.</p>
+      <div class="hero__cta">
+        <a href="#produtos" class="btn btn--accent btn--lg">Ver Coleção</a>
+        <a href="shop.html" class="btn btn--outline btn--lg" style="color:#fff;border-color:rgba(255,255,255,0.4);">Explorar Loja</a>
+      </div>
+
+      <!-- Trust Seals dentro do hero -->
+      <div class="trust-seals">
+        <div class="trust-seal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          <span>Entrega Rápida</span>
+        </div>
+        <div class="trust-seal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          <span>Garantia 10 Anos</span>
+        </div>
+        <div class="trust-seal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          <span>Pagamento Seguro</span>
+        </div>
+        <div class="trust-seal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/></svg>
+          <span>Atendimento Especializado</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CATEGORIAS ====== -->
+  <section class="section" id="categorias">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="caption">Navegue por Categoria</p>
+        <h2 class="display-md">O que você está construindo?</h2>
+        <p class="body-md">Cada ambiente merece metais com personalidade. Escolha a categoria e encontre o acabamento perfeito.</p>
+      </div>
+
+      <div class="categories-grid">
+        <a href="shop.html?cat=torneiras" class="category-card reveal">
+          <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&q=80" alt="Torneiras gourmet">
+          <div class="category-card__overlay">
+            <div>
+              <span>Torneiras</span>
+              <h3>Cozinha & Banheiro</h3>
+            </div>
+          </div>
+        </a>
+
+        <a href="shop.html?cat=cubas" class="category-card reveal">
+          <img src="https://images.unsplash.com/photo-1620626012053-1c9c0e1c8f7b?w=600&q=80" alt="Cubas e pias">
+          <div class="category-card__overlay">
+            <div>
+              <span>Cubas</span>
+              <h3>Inox & Granito</h3>
+            </div>
+          </div>
+        </a>
+
+        <a href="shop.html?cat=chuveiros" class="category-card reveal">
+          <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&q=80" alt="Chuveiros e duchas">
+          <div class="category-card__overlay">
+            <div>
+              <span>Chuveiros</span>
+              <h3>Elétricos & Hidráulicos</h3>
+            </div>
+          </div>
+        </a>
+
+        <a href="shop.html?cat=acessorios" class="category-card reveal">
+          <img src="https://images.unsplash.com/photo-1567225591450-06036b3392a6?w=600&q=80" alt="Acessórios em cobre">
+          <div class="category-card__overlay">
+            <div>
+              <span>Acessórios</span>
+              <h3>Acabamentos Premium</h3>
+            </div>
+          </div>
+        </a>
+
+        <a href="shop.html?cat=loucas" class="category-card reveal">
+          <img src="https://images.unsplash.com/photo-1604014237800-1c9102c219da?w=600&q=80" alt="Louças sanitárias">
+          <div class="category-card__overlay">
+            <div>
+              <span>Louças</span>
+              <h3>Banheiro Moderno</h3>
+            </div>
+          </div>
+        </a>
+
+        <a href="shop.html?cat=registros" class="category-card reveal">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Registros e válvulas">
+          <div class="category-card__overlay">
+            <div>
+              <span>Registros</span>
+              <h3>Controle & Durabilidade</h3>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PRODUTOS EM DESTAQUE ====== -->
+  <section class="section" id="produtos" style="background: var(--v-surface-elevated);">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="caption">Mais Vendidos</p>
+        <h2 class="display-md">O que os melhores profissionais escolhem</h2>
+        <p class="body-md">Produtos que arquitetos, construtores e decoradores compram de novo. E de novo.</p>
+      </div>
+
+      <div class="product-grid" id="featured-products">
+        <!-- Produtos renderizados via JS -->
+      </div>
+
+      <div style="text-align:center;margin-top:var(--space-7);">
+        <a href="shop.html" class="btn btn--primary btn--lg">Ver Todos os Produtos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== POR QUE ESCOLHER A VETRA ====== -->
+  <section class="section" id="sobre">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="caption">Nosso Diferencial</p>
+        <h2 class="display-md">Por que a Vetra é diferente</h2>
+        <p class="body-md">Não vendemos produtos. Entregamos confiança para quem construiu reputação no acabamento.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-item reveal">
+          <div class="feature-item__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3>Garantia de 10 Anos</h3>
+          <p>Não é marketing. É engenharia. Nossos metais passam por testes de corrosão e desgaste que ultrapassam padrões industriais.</p>
+        </div>
+
+        <div class="feature-item reveal">
+          <div class="feature-item__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3>Entrega em 48h</h3>
+          <p>Para São Paulo e Grande SP. O resto do Brasil recebe em até 5 dias úteis. Sem histórico de atraso.</p>
+        </div>
+
+        <div class="feature-item reveal">
+          <div class="feature-item__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Pagamento Seguro</h3>
+          <p>PIX com desconto, cartão em até 10x sem juros, e criptografia SSL em toda a jornada de checkout.</p>
+        </div>
+
+        <div class="feature-item reveal">
+          <div class="feature-item__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/></svg>
+          </div>
+          <h3>Atendimento de Quem Entende</h3>
+          <p>Nosso time fala a língua de quem obra. Dúvida técnica sobre instalação? A gente resolve, não transfere.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== DEPOIMENTOS ====== -->
+  <section class="section" style="background: var(--v-bg-warm);">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="caption">Quem Constrói Confia</p>
+        <h2 class="display-md">Depoimentos de quem vive o acabamento</h2>
+        <p class="body-md">Arquitetos, construtores e decoradores que não têm tempo para retrabalho.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"A torneira gourmet da Vetra é o único item que meus clientes mencionam espontaneamente na entrega. 'Essa torneira é outro nível' — ouço isso toda semana."</p>
+          <div class="testimonial-card__author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80" alt="Carlos Mendes">
+            <div>
+              <h4>Carlos Mendes</h4>
+              <p>Arquiteto — CM Arquitetura, São Paulo</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"Trabalho com obra há 15 anos. A taxa de retorno por defeito nos metais da Vetra é zero. Zero. Isso não existe no mercado."</p>
+          <div class="testimonial-card__author">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&q=80" alt="Roberto Silva">
+            <div>
+              <h4>Roberto Silva</h4>
+              <p>Construtor — RS Construtora, Campinas</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"A entrega em 48h salvou um apartamento inteiro. Cliente final queria trocar os metais 3 dias antes da vistoria. A Vetra entregou em São Paulo no dia seguinte."</p>
+          <div class="testimonial-card__author">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80" alt="Fernanda Costa">
+            <div>
+              <h4>Fernanda Costa</h4>
+              <p>Decoradora — Ateliê FC, Rio de Janeiro</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"Instalei a cuba dupla Franke em uma cozinha de alto padrão. Depois de 2 anos de uso intenso, parece que saiu da caixa ontem. O inox 304 da Vetra é diferenciado."</p>
+          <div class="testimonial-card__author">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80" alt="André Nakamura">
+            <div>
+              <h4>André Nakamura</h4>
+              <p>Engenheiro Civil — Nakamura Projetos, Curitiba</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== NEWSLETTER ====== -->
+  <section class="newsletter">
+    <div class="container">
+      <h2 class="display-md">Fique por dentro das novidades</h2>
+      <p>Lançamentos, promoções de ferramentas e dicas de instalação. Sem spam. Sem enrolação.</p>
+      <form class="newsletter-form" onsubmit="event.preventDefault(); showToast('Você está inscrito! ✅', 'success');">
+        <input type="email" placeholder="Seu melhor e-mail" required>
+        <button type="submit" class="btn btn--accent">Inscrever-se</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer" id="contato">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="logo" style="color:#fff;">VETRA<span style="color:var(--v-accent);">.</span></a>
+          <p>Metais sanitários premium para quem não aceita "bom o suficiente". Fundada por quem vive obra.</p>
+        </div>
+
+        <div class="footer__links">
+          <h4>Loja</h4>
+          <a href="shop.html?cat=torneiras">Torneiras</a>
+          <a href="shop.html?cat=cubas">Cubas</a>
+          <a href="shop.html?cat=chuveiros">Chuveiros</a>
+          <a href="shop.html?cat=acessorios">Acessórios</a>
+          <a href="shop.html?cat=loucas">Louças</a>
+        </div>
+
+        <div class="footer__links">
+          <h4>Institucional</h4>
+          <a href="#sobre">Sobre a Vetra</a>
+          <a href="#contato">Contato</a>
+          <a href="#">Política de Envio</a>
+          <a href="#">Trocas e Devoluções</a>
+          <a href="#">Privacidade</a>
+        </div>
+
+        <div class="footer__links">
+          <h4>Contato</h4>
+          <a href="mailto:contato@vetra.com.br">contato@vetra.com.br</a>
+          <a href="tel:+5511999999999">(11) 99999-9999</a>
+          <a href="#">Seg–Sex: 8h às 18h</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2025 Vetra Metais Sanitários. Todos os direitos reservados.</span>
+        <span>Feito com cuidado em São Paulo, Brasil 🇧🇷</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== CARRINHO SIDEBAR ====== -->
+  <div class="cart-overlay" onclick="closeCart()"></div>
+  <div class="cart-sidebar">
+    <div class="cart-header">
+      <h3>Seu Carrinho</h3>
+      <button class="cart-close" onclick="closeCart()">×</button>
+    </div>
+    <div class="cart-items">
+      <div class="cart-empty">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M6 6h15l-1.5 9h-12L6 6zm0 0L5 3H2m4 3l1.5 9m9.5 0v0a2 2 0 11-4 0m4 0v0a2 2 0 11-4 0"/>
+        </svg>
+        <p>Seu carrinho está vazio</p>
+        <a href="shop.html" class="btn btn--outline" style="margin-top:16px;">Continuar Comprando</a>
+      </div>
+    </div>
+    <div class="cart-footer" style="display:none;">
+      <div class="cart-total">
+        <span>Total</span>
+        <span class="cart-total-value">R$ 0,00</span>
+      </div>
+      <a href="checkout.html" class="btn btn--accent btn--full">Finalizar Compra</a>
+      <p style="text-align:center;font-size:12px;color:var(--v-text-muted);margin-top:var(--space-3);">
+        Frete grátis em compras acima de R$500
+      </p>
+    </div>
+  </div>
+
+  <!-- ====== SCROLL TO TOP ====== -->
+  <button class="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <!-- ====== PRODUTOS JSON ====== -->
+  <script>
+    const PRODUCTS = [
+      {"id":15,"nome":"Torneira Lavatório New Edge Ouro Polido","categoria":"Torneiras - Banheiro/Lavabo","preco_medio":2999.90,"descricao":"Monocomando bancada bica baixa, acabamento ouro polido, design premium New Edge","imagem":"https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500","marca":"Docol","badge":"premium"},
+      {"id":18,"nome":"Torneira Banheiro Monocomando Grafite Escovado","categoria":"Torneiras - Banheiro/Lavabo","preco_medio":1769.90,"descricao":"Monocomando chuveiro e ducha higiênica alta pressão, acabamento grafite escovado premium","imagem":"https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500","marca":"Docol","badge":"premium"},
+      {"id":27,"nome":"Cuba Cozinha Sobrepor Franke Smart 86x50 Dupla","categoria":"Cubas e Pias - Cozinha","preco_medio":2199.00,"descricao":"Cuba dupla de sobrepor em aço inox, 86x50cm, com válvula, linha Smart","imagem":"https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500","marca":"Franke","badge":"mais-vendido"},
+      {"id":30,"nome":"Cuba Cozinha Granito Pitaya 120cm Cuba Inox Dupla","categoria":"Cubas e Pias - Cozinha","preco_medio":2198.90,"descricao":"Pia cozinha granito Pitaya 120cm com cuba inox dupla, acabamento premium","imagem":"https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500","marca":"Magazine Luiza","badge":"mais-vendido"},
+      {"id":5,"nome":"Torneira Cozinha Gourmet Monocomando Tramontina Versatille","categoria":"Torneiras - Cozinha","preco_medio":549.00,"descricao":"Monocomando bica alta em aço inox AISI 304, mangueira flexível de silicone, bica giratória 360°","imagem":"https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500","marca":"Tramontina"},
+      {"id":20,"nome":"Torneira Banheiro Monocomando Docol Doc Preto/Cromado","categoria":"Torneiras - Banheiro/Lavabo","preco_medio":799.00,"descricao":"Monocomando para banheiro bancada, design bicolor preto e cromado, linha Doc","imagem":"https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500","marca":"Docol","badge":"novo"},
+      {"id":6,"nome":"Torneira Monocomando Cozinha Spin Gourmet Cromada","categoria":"Torneiras - Cozinha","preco_medio":899.00,"descricao":"Monocomando de mesa para cozinha Spin Gourmet, alta qualidade, resistência e durabilidade","imagem":"https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500","marca":"Deca"},
+      {"id":10,"nome":"Torneira Gourmet Monocomando Bica Alta 60cm Preta/Cromada","categoria":"Torneiras - Cozinha","preco_medio":459.00,"descricao":"Monocomando bica alta 60cm, design bicolor preto e cromado, acionamento suave","imagem":"https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500","marca":"Docol","badge":"promo"},
+      {"id":44,"nome":"Chuveiro Ducha Loren Shower Eletrônica Lorenzetti","categoria":"Metais Sanitários - Chuveiros/Duchas","preco_medio":207.99,"descricao":"Ducha eletrônica Loren Shower completa, temperatura controlada digitalmente","imagem":"https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500","marca":"Lorenzetti"},
+      {"id":36,"nome":"Cuba Banheiro Inox 40x34x12cm Tramontina","categoria":"Cubas e Pias - Banheiro/Lavabo","preco_medio":667.45,"descricao":"Cuba de inox retangular 40x34x12cm, acabamento acetinado, alta durabilidade","imagem":"https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500","marca":"Tramontina","badge":"mais-vendido"},
+      {"id":4,"nome":"Torneira Gourmet Monocomando Cozinha Bica Extensível Preta","categoria":"Torneiras - Cozinha","preco_medio":399.90,"descricao":"Monocomando com bica extensível, acabamento preto fosco, design minimalista e elegante","imagem":"https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500","marca":"Celite","badge":"novo"},
+      {"id":8,"nome":"Torneira Gourmet Monocomando Cozinha Filtro Inox","categoria":"Torneiras - Cozinha","preco_medio":349.90,"descricao":"Monocomando com saída de água filtrada integrada, inox cromado, dupla função","imagem":"https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500","marca":"Pingoo"}
+    ];
+  </script>
+
+  <script src="js/app.js"></script>
+  <script>
+    // Renderiza produtos em destaque
+    function renderFeaturedProducts() {
+      const grid = document.getElementById('featured-products');
+      if (!grid) return;
+
+      grid.innerHTML = PRODUCTS.map(p => {
+        const installment = calculateInstallment(p.preco_medio, 10);
+        let badgeHtml = '';
+        if (p.badge === 'premium') badgeHtml = '<span class="badge badge--outline product-card__badge">Premium</span>';
+        else if (p.badge === 'mais-vendido') badgeHtml = '<span class="badge badge--best product-card__badge">Mais Vendido</span>';
+        else if (p.badge === 'novo') badgeHtml = '<span class="badge badge--new product-card__badge">Novo</span>';
+        else if (p.badge === 'promo') badgeHtml = '<span class="badge badge--sale product-card__badge">Promoção</span>';
+
+        return `
+          <div class="product-card reveal">
+            <div class="product-card__img">
+              ${badgeHtml}
+              <button class="product-card__wishlist" data-id="${p.id}" onclick="toggleWishlist(${p.id})">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+                </svg>
+              </button>
+              <img src="${p.imagem}" alt="${p.nome}" loading="lazy">
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">${p.categoria}</p>
+              <h3 class="product-card__name">${p.nome}</h3>
+              <div class="product-card__price">
+                <span class="product-card__price-current">${formatPrice(p.preco_medio)}</span>
+              </div>
+              <p class="product-card__price-installment">${installment.text}</p>
+            </div>
+            <div class="product-card__actions">
+              <button class="btn btn--primary btn--full" onclick='addToCart({"id":${p.id},"name":"${p.nome.replace(/"/g,'\\"')}","price":${p.preco_medio},"image":"${p.imagem}","qty":1})'>
+                Adicionar ao Carrinho
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Re-initialize scroll reveal for new elements
+      initScrollReveal();
+      loadWishlist();
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderFeaturedProducts();
+    });
+  </script>
+</body>
+</html>

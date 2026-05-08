@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Lista de Desejos — Vetra Metais Sanitários</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Promo Bar -->
+  <div class="promo-bar">Frete grátis em compras acima de R$ 500 | Entrega em todo Brasil</div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="logo">Vetra<span>.</span></a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link">Loja</a>
+        <a href="#" class="nav-link">Coleções</a>
+        <a href="#" class="nav-link">Sobre</a>
+        <a href="#" class="nav-link">Contato</a>
+      </div>
+      <div class="nav-actions">
+        <button class="cart-btn" aria-label="Carrinho">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 6h15l-1.5 9h-12L6 6zm0 0L5 3H2m4 3l1.5 9m9.5 0v0a2 2 0 11-4 0m4 0v0a2 2 0 11-4 0"/>
+          </svg>
+          <span class="cart-count" style="display:none">0</span>
+        </button>
+        <a href="wishlist.html" style="color:var(--v-accent);padding:4px;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2">
+            <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+          </svg>
+        </a>
+        <button class="mobile-toggle" onclick="toggleMobileMenu()">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <button class="mobile-menu__close" onclick="closeMobileMenu()">✕</button>
+    <div class="mobile-menu__links">
+      <a href="index.html" onclick="closeMobileMenu()">Home</a>
+      <a href="shop.html" onclick="closeMobileMenu()">Loja</a>
+      <a href="#" onclick="closeMobileMenu()">Coleções</a>
+      <a href="#" onclick="closeMobileMenu()">Sobre</a>
+      <a href="#" onclick="closeMobileMenu()">Contato</a>
+    </div>
+  </div>
+
+  <!-- Wishlist Section -->
+  <section class="section" style="padding-top:calc(64px + var(--space-8))">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:var(--space-7)">
+        <span class="caption" style="margin-bottom:var(--space-3);display:block">Salvos para depois</span>
+        <h1 class="display-md">Minha Lista de Desejos</h1>
+        <p class="body-md" style="max-width:480px;margin:var(--space-3) auto 0">
+          As peças que você curtiu. Sem pressa — boas escolhas não precisam ser rápidas.
+        </p>
+      </div>
+
+      <!-- Placeholder: JS vai preencher com produtos da wishlist -->
+      <div id="wishlistGrid" class="wishlist-grid">
+        <!-- Estado vazio inicial -->
+        <div id="wishlistEmpty" style="grid-column:1 / -1;text-align:center;padding:var(--space-9) 0">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="var(--v-border)" stroke-width="1.5" style="margin:0 auto var(--space-4)">
+            <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+          </svg>
+          <p style="color:var(--v-text-muted);font-size:16px;margin-bottom:var(--space-4)">Sua lista de desejos está vazia.</p>
+          <a href="shop.html" class="btn btn--accent">Explorar Loja</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="logo" style="color:#fff">Vetra<span style="color:var(--v-accent)">.</span></a>
+          <p>Metais sanitários que resistem ao tempo. Feitos para quem constrói para durar.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Loja</h4>
+          <a href="shop.html">Todos os Produtos</a>
+          <a href="#">Torneiras</a>
+          <a href="#">Duchas</a>
+          <a href="#">Cubas</a>
+        </div>
+        <div class="footer__links">
+          <h4>Empresa</h4>
+          <a href="#">Sobre a Vetra</a>
+          <a href="#">Nosso Processo</a>
+          <a href="#">Garantia</a>
+          <a href="#">Contato</a>
+        </div>
+        <div class="footer__links">
+          <h4>Ajuda</h4>
+          <a href="#">Instalação</a>
+          <a href="#">Cuidados</a>
+          <a href="#">Trocas e Devoluções</a>
+          <a href="#">FAQ</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2025 Vetra Metais Sanitários. Todos os direitos reservados.</span>
+        <span>Boituva, São Paulo — Brasil</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-overlay" onclick="closeCart()"></div>
+  <div class="cart-sidebar">
+    <div class="cart-header">
+      <h3>Seu Carrinho</h3>
+      <button class="cart-close" onclick="closeCart()">✕</button>
+    </div>
+    <div class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <span class="cart-total-value">R$ 0,00</span>
+      </div>
+      <a href="checkout.html" class="btn btn--accent btn--lg btn--full">Finalizar Compra</a>
+    </div>
+  </div>
+
+  <!-- Scroll Top -->
+  <button class="scroll-top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="js/app.js"></script>
+  <script>
+    // Renderiza wishlist com dados placeholder
+    const WISHLIST_PRODUCTS = [
+      { id: 'tor-cob-001', name: 'Torneira Monocomando Cobre Envelhecido', price: 1890, image: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=80&auto=format&fit=crop', category: 'Torneiras', installment: '10x de R$ 189,00' },
+      { id: 'cub-cob-003', name: 'Cuba de Cobre Martelada à Mão', price: 3890, image: 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=400&q=80&auto=format&fit=crop', category: 'Cubas', installment: '10x de R$ 389,00' },
+      { id: 'kit-cob-004', name: 'Kit Acessórios Banheiro Cobre', price: 590, image: 'https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=400&q=80&auto=format&fit=crop', category: 'Acessórios', installment: '10x de R$ 59,00', originalPrice: 738 },
+      { id: 'duc-cob-002', name: 'Ducha Quadrada Cobre Natural', price: 2450, image: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=400&q=80&auto=format&fit=crop', category: 'Duchas', installment: '10x de R$ 245,00' }
+    ];
+
+    function renderWishlist() {
+      const grid = document.getElementById('wishlistGrid');
+      const empty = document.getElementById('wishlistEmpty');
+      if (!grid) return;
+
+      // Interseção entre wishlist (localStorage) e produtos disponíveis
+      const saved = JSON.parse(localStorage.getItem('vetra_metais_wishlist') || '[]');
+      const matched = WISHLIST_PRODUCTS.filter(p => saved.includes(p.id));
+
+      if (matched.length === 0) {
+        if (empty) empty.style.display = 'block';
+        return;
+      }
+
+      if (empty) empty.style.display = 'none';
+
+      grid.innerHTML = matched.map(p => `
+        <article class="product-card reveal">
+          <a href="product.html" style="display:block">
+            <div class="product-card__img">
+              <img src="${p.image}" alt="${p.name}">
+            </div>
+          </a>
+          <div class="product-card__info">
+            <p class="product-card__category">${p.category}</p>
+            <h3 class="product-card__name">${p.name}</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">${formatPrice(p.price)}</span>
+              ${p.originalPrice ? `<span class="product-card__price-original">${formatPrice(p.originalPrice)}</span>` : ''}
+              <span class="product-card__price-installment">${p.installment}</span>
+            </div>
+          </div>
+          <div class="product-card__actions" style="padding:0 var(--space-4) var(--space-4);display:flex;gap:var(--space-2)">
+            <button class="btn btn--primary btn--full" onclick="addToCart({id:'${p.id}',name:'${p.name}',price:${p.price},image:'${p.image.replace('w=400','w=200')}',category:'${p.category}'})" style="font-size:13px">Mover para Carrinho</button>
+            <button class="btn btn--ghost" onclick="toggleWishlist('${p.id}');renderWishlist();" title="Remover">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 6L6 18M6 6l12 12"/>
+              </svg>
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    document.addEventListener('DOMContentLoaded', renderWishlist);
+  </script>
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — Vetra Metais Sanitários</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Promo Bar -->
+  <div class="promo-bar">Frete grátis em compras acima de R$ 500 | Entrega em todo Brasil</div>
+
+  <!-- Navbar (sem carrinho) -->
+  <nav class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="logo">Vetra<span>.</span></a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link">Loja</a>
+        <a href="#" class="nav-link">Coleções</a>
+        <a href="#" class="nav-link">Sobre</a>
+        <a href="#" class="nav-link">Contato</a>
+      </div>
+      <div class="nav-actions">
+        <a href="wishlist.html" style="color:var(--v-primary);padding:4px;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+          </svg>
+        </a>
+        <button class="mobile-toggle" onclick="toggleMobileMenu()">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <button class="mobile-menu__close" onclick="closeMobileMenu()">✕</button>
+    <div class="mobile-menu__links">
+      <a href="index.html" onclick="closeMobileMenu()">Home</a>
+      <a href="shop.html" onclick="closeMobileMenu()">Loja</a>
+      <a href="#" onclick="closeMobileMenu()">Coleções</a>
+      <a href="#" onclick="closeMobileMenu()">Sobre</a>
+      <a href="#" onclick="closeMobileMenu()">Contato</a>
+    </div>
+  </div>
+
+  <!-- Checkout -->
+  <section class="checkout">
+    <div class="container">
+      <h1 class="display-md" style="margin-bottom:var(--space-6)">Finalizar Compra</h1>
+
+      <div class="checkout-grid">
+        <!-- Formulário -->
+        <div class="checkout-form">
+          <form id="checkoutForm">
+            <h2 style="margin-bottom:var(--space-5)">Dados Pessoais</h2>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Nome completo</label>
+                <input type="text" placeholder="João da Silva" required>
+              </div>
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="joao@email.com" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Telefone / WhatsApp</label>
+                <input type="tel" placeholder="(11) 99999-9999" required>
+              </div>
+              <div class="form-group">
+                <label>CPF</label>
+                <input type="text" placeholder="000.000.000-00" required>
+              </div>
+            </div>
+
+            <h2 style="margin-top:var(--space-6);margin-bottom:var(--space-5)">Endereço de Entrega</h2>
+            <div class="form-row">
+              <div class="form-group">
+                <label>CEP</label>
+                <input type="text" placeholder="00000-000" required>
+              </div>
+              <div class="form-group" style="display:flex;align-items:flex-end">
+                <button type="button" class="btn btn--ghost" style="width:100%;min-height:44px">Buscar CEP</button>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Endereço</label>
+              <input type="text" placeholder="Rua, Avenida, Travessa..." required>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Número</label>
+                <input type="text" placeholder="123" required>
+              </div>
+              <div class="form-group">
+                <label>Complemento</label>
+                <input type="text" placeholder="Apto, bloco, sala...">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Cidade</label>
+                <input type="text" placeholder="São Paulo" required>
+              </div>
+              <div class="form-group">
+                <label>Estado</label>
+                <select required>
+                  <option value="">Selecione</option>
+                  <option value="AC">Acre</option>
+                  <option value="AL">Alagoas</option>
+                  <option value="AP">Amapá</option>
+                  <option value="AM">Amazonas</option>
+                  <option value="BA">Bahia</option>
+                  <option value="CE">Ceará</option>
+                  <option value="DF">Distrito Federal</option>
+                  <option value="ES">Espírito Santo</option>
+                  <option value="GO">Goiás</option>
+                  <option value="MA">Maranhão</option>
+                  <option value="MT">Mato Grosso</option>
+                  <option value="MS">Mato Grosso do Sul</option>
+                  <option value="MG">Minas Gerais</option>
+                  <option value="PA">Pará</option>
+                  <option value="PB">Paraíba</option>
+                  <option value="PR">Paraná</option>
+                  <option value="PE">Pernambuco</option>
+                  <option value="PI">Piauí</option>
+                  <option value="RJ">Rio de Janeiro</option>
+                  <option value="RN">Rio Grande do Norte</option>
+                  <option value="RS">Rio Grande do Sul</option>
+                  <option value="RO">Rondônia</option>
+                  <option value="RR">Roraima</option>
+                  <option value="SC">Santa Catarina</option>
+                  <option value="SP">São Paulo</option>
+                  <option value="SE">Sergipe</option>
+                  <option value="TO">Tocantins</option>
+                </select>
+              </div>
+            </div>
+
+            <h2 style="margin-top:var(--space-6);margin-bottom:var(--space-5)">Pagamento</h2>
+            <div style="background:var(--v-bg-warm);padding:var(--space-5);border:1px solid var(--v-border-light);margin-bottom:var(--space-5)">
+              <div style="display:flex;align-items:center;gap:var(--space-3);margin-bottom:var(--space-4)">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--v-accent)" stroke-width="2">
+                  <rect x="1" y="4" width="22" height="16" rx="2"/>
+                  <path d="M1 10h22"/>
+                </svg>
+                <span style="font-weight:600">Cartão de Crédito (Stripe)</span>
+              </div>
+              <div class="form-group">
+                <label>Número do Cartão</label>
+                <input type="text" placeholder="0000 0000 0000 0000" required>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Validade</label>
+                  <input type="text" placeholder="MM/AA" required>
+                </div>
+                <div class="form-group">
+                  <label>CVV</label>
+                  <input type="text" placeholder="123" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Nome no Cartão</label>
+                <input type="text" placeholder="Como está impresso no cartão" required>
+              </div>
+              <p style="font-size:12px;color:var(--v-text-muted);margin-top:var(--space-3)">
+                Pagamento processado com segurança via Stripe. Seus dados nunca tocam nossos servidores.
+              </p>
+            </div>
+
+            <button type="submit" class="btn btn--accent btn--lg btn--full" style="margin-top:var(--space-4)">
+              Finalizar Compra
+            </button>
+          </form>
+        </div>
+
+        <!-- Resumo do Pedido -->
+        <div>
+          <div class="checkout-summary">
+            <h3>Resumo do Pedido</h3>
+
+            <!-- Items do carrinho -->
+            <div id="checkoutItems" style="margin-bottom:var(--space-5);border-bottom:1px solid var(--v-border-light);padding-bottom:var(--space-4)">
+              <!-- JS preenche -->
+              <p style="color:var(--v-text-muted);font-size:14px">Seu carrinho está vazio</p>
+            </div>
+
+            <div class="summary-item">
+              <span>Subtotal</span>
+              <span id="checkoutSubtotal">R$ 0,00</span>
+            </div>
+            <div class="summary-item">
+              <span>Frete</span>
+              <span id="checkoutFrete">R$ 0,00</span>
+            </div>
+            <div class="summary-item total">
+              <span>Total</span>
+              <span id="checkoutTotal">R$ 0,00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Minimal -->
+  <footer class="footer" style="padding:var(--space-6) 0">
+    <div class="container">
+      <div class="footer__bottom" style="border:none;padding:0">
+        <span>© 2025 Vetra Metais Sanitários. Todos os direitos reservados.</span>
+        <span>Boituva, São Paulo — Brasil</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <button class="scroll-top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="js/app.js"></script>
+  <script>
+    // Preenche os itens do carrinho no checkout
+    document.addEventListener('DOMContentLoaded', () => {
+      const container = document.getElementById('checkoutItems');
+      if (!container || !window.cart) return;
+
+      if (cart.length === 0) {
+        container.innerHTML = '<p style="color:var(--v-text-muted);font-size:14px">Seu carrinho está vazio. <a href="shop.html" style="color:var(--v-accent);text-decoration:underline">Voltar à loja</a></p>';
+      } else {
+        container.innerHTML = cart.map(item => `
+          <div style="display:flex;gap:var(--space-3);margin-bottom:var(--space-3)">
+            <img src="${item.image}" alt="${item.name}" style="width:56px;height:56px;object-fit:cover;background:var(--v-bg-warm)">
+            <div style="flex:1">
+              <p style="font-size:13px;font-weight:600;margin-bottom:2px">${item.name}</p>
+              <p style="font-size:12px;color:var(--v-text-muted)">Qtd: ${item.qty}</p>
+            </div>
+            <div style="font-weight:700;font-size:14px">${formatPrice(item.price * item.qty)}</div>
+          </div>
+        `).join('');
+      }
+    });
+  </script>
+</body>
+</html>

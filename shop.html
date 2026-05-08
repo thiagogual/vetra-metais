@@ -1,0 +1,1738 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nossa Coleção — Vetra Metais Sanitários</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔺</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="promo-bar">Frete grátis em compras acima de R$ 500 | 10x sem juros em todo o site</div>
+
+  <nav class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="logo">VET<span>RA</span></a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Início</a>
+        <a href="shop.html" class="nav-link">Loja</a>
+        <a href="about.html" class="nav-link">Sobre</a>
+        <a href="contact.html" class="nav-link">Contato</a>
+        <a href="wishlist.html" class="nav-link">❤️ Desejos</a>
+      </div>
+      <div class="nav-actions">
+        <button class="cart-btn" aria-label="Carrinho">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6h15l-1.5 9h-12L6 6zm0 0L5 3H2m4 3l1.5 9m9.5 0v0a2 2 0 11-4 0m4 0v0a2 2 0 11-4 0"/></svg>
+          <span class="cart-count" style="display:none">0</span>
+        </button>
+        <button class="mobile-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="cart-overlay"></div>
+  <div class="cart-sidebar">
+    <div class="cart-header"><h3>Seu Carrinho</h3><button class="cart-close">×</button></div>
+    <div class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Total</span><span class="cart-total-value">R$ 0,00</span></div>
+      <a href="checkout.html" class="btn btn--accent btn--full" style="margin-bottom:8px;">Finalizar Compra</a>
+      <button class="btn btn--ghost btn--full" onclick="closeCart()">Continuar Comprando</button>
+    </div>
+  </div>
+
+  <section class="hero" style="min-height:50vh;">
+    <div class="hero__bg"><img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1920&q=80" alt="Metais Sanitários"></div>
+    <div class="hero__overlay"></div>
+    <div class="container hero__content" style="text-align:center;">
+      <span class="caption">Edição Limitada • Qualidade Premium</span>
+      <h1 class="display-xl">Nossa Coleção</h1>
+      <p class="body-lg">Cada peça é escolhida a dedo. Não vendemos o que não usaríamos em nossa própria casa.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header" style="margin-bottom:var(--space-6);">
+        <p class="caption">90 produtos selecionados</p>
+        <h2 class="display-md">Encontre o que falta no seu projeto</h2>
+      </div>
+
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        <input type="text" id="searchInput" placeholder="Buscar por produto, categoria ou marca...">
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Todas</button>
+        <button class="filter-btn" data-filter="torneiras-cozinha">Torneiras Cozinha</button>
+        <button class="filter-btn" data-filter="torneiras-banheiro">Torneiras Banheiro</button>
+        <button class="filter-btn" data-filter="cubas-cozinha">Cubas Cozinha</button>
+        <button class="filter-btn" data-filter="cubas-banheiro">Cubas Banheiro</button>
+        <button class="filter-btn" data-filter="chuveiros">Chuveiros</button>
+        <button class="filter-btn" data-filter="registros">Registros</button>
+        <button class="filter-btn" data-filter="acessorios">Acessórios</button>
+        <button class="filter-btn" data-filter="loucas">Louças</button>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+
+        <article class="product-card reveal" data-category="torneiras-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500" alt="Torneira Gourmet Monocomando Cozinha Bica Alta Cromada">
+            <span class="product-card__badge badge badge--best">Mais Vendido</span>
+            <button class="product-card__wishlist" data-id="1" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Cozinha</p>
+            <h3 class="product-card__name">Torneira Gourmet Monocomando Cozinha Bica Alta Cromada</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 299,90</span>
+              <span class="product-card__price-original">R$ 335,89</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 29,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'1',name:'Torneira Gourmet Monocomando Cozinha Bica Alta Cromada',price:299.9,image:'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=1" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500" alt="Torneira Cozinha Gourmet Misturador Monocomando 50cm">
+            <span class="product-card__badge badge badge--best">Mais Vendido</span>
+            <button class="product-card__wishlist" data-id="2" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Cozinha</p>
+            <h3 class="product-card__name">Torneira Cozinha Gourmet Misturador Monocomando 50cm</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 235,00</span>
+              <span class="product-card__price-original">R$ 263,20</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 23,50 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'2',name:'Torneira Cozinha Gourmet Misturador Monocomando 50cm',price:235.0,image:'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=2" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500" alt="Torneira Cozinha Bica Alta Gali Cromada">
+            <span class="product-card__badge badge badge--best">Mais Vendido</span>
+            <button class="product-card__wishlist" data-id="3" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Cozinha</p>
+            <h3 class="product-card__name">Torneira Cozinha Bica Alta Gali Cromada</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 189,90</span>
+              <span class="product-card__price-original">R$ 212,69</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 18,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'3',name:'Torneira Cozinha Bica Alta Gali Cromada',price:189.9,image:'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=3" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500" alt="Torneira Gourmet Monocomando Cozinha Bica Extensível Preta">
+            <span class="product-card__badge badge badge--new">Novo</span>
+            <button class="product-card__wishlist" data-id="4" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Cozinha</p>
+            <h3 class="product-card__name">Torneira Gourmet Monocomando Cozinha Bica Extensível Preta</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 399,90</span>
+              <span class="product-card__price-original">R$ 447,89</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 39,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'4',name:'Torneira Gourmet Monocomando Cozinha Bica Extensível Preta',price:399.9,image:'https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=4" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500" alt="Torneira Cozinha Gourmet Monocomando Tramontina Versatille">
+            <span class="product-card__badge badge badge--new">Novo</span>
+            <button class="product-card__wishlist" data-id="5" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Cozinha</p>
+            <h3 class="product-card__name">Torneira Cozinha Gourmet Monocomando Tramontina Versatille</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 549,00</span>
+              <span class="product-card__price-original">R$ 614,88</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 54,90 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'5',name:'Torneira Cozinha Gourmet Monocomando Tramontina Versatille',price:549.0,image:'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=5" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500" alt="Torneira Monocomando Cozinha Spin Gourmet Cromada">
+            <span class="product-card__badge badge badge--new">Novo</span>
+            <button class="product-card__wishlist" data-id="6" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Cozinha</p>
+            <h3 class="product-card__name">Torneira Monocomando Cozinha Spin Gourmet Cromada</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 899,00</span>
+              <span class="product-card__price-original">R$ 1.006,88</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 89,90 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'6',name:'Torneira Monocomando Cozinha Spin Gourmet Cromada',price:899.0,image:'https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=6" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500" alt="Torneira Cozinha Parede Bica Móvel Cromada">
+            <button class="product-card__wishlist" data-id="7" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Cozinha</p>
+            <h3 class="product-card__name">Torneira Cozinha Parede Bica Móvel Cromada</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 129,90</span>
+              <span class="product-card__price-original">R$ 145,49</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 12,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'7',name:'Torneira Cozinha Parede Bica Móvel Cromada',price:129.9,image:'https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=7" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500" alt="Torneira Gourmet Monocomando Cozinha Filtro Inox">
+            <button class="product-card__wishlist" data-id="8" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Cozinha</p>
+            <h3 class="product-card__name">Torneira Gourmet Monocomando Cozinha Filtro Inox</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 349,90</span>
+              <span class="product-card__price-original">R$ 391,89</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 34,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'8',name:'Torneira Gourmet Monocomando Cozinha Filtro Inox',price:349.9,image:'https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=8" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500" alt="Torneira Misturador Monocomando Cozinha Luxo Cromada">
+            <button class="product-card__wishlist" data-id="9" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Cozinha</p>
+            <h3 class="product-card__name">Torneira Misturador Monocomando Cozinha Luxo Cromada</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 189,00</span>
+              <span class="product-card__price-original">R$ 211,68</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 18,90 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'9',name:'Torneira Misturador Monocomando Cozinha Luxo Cromada',price:189.0,image:'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=9" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500" alt="Torneira Gourmet Monocomando Bica Alta 60cm Preta/Cromada">
+            <button class="product-card__wishlist" data-id="10" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Cozinha</p>
+            <h3 class="product-card__name">Torneira Gourmet Monocomando Bica Alta 60cm Preta/Cromada</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 459,00</span>
+              <span class="product-card__price-original">R$ 514,08</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 45,90 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'10',name:'Torneira Gourmet Monocomando Bica Alta 60cm Preta/Cromada',price:459.0,image:'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=10" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500" alt="Torneira Lavatório Monocomando Bica Baixa Cromada">
+            <button class="product-card__wishlist" data-id="11" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Torneira Lavatório Monocomando Bica Baixa Cromada</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 219,99</span>
+              <span class="product-card__price-original">R$ 246,39</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 22,00 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'11',name:'Torneira Lavatório Monocomando Bica Baixa Cromada',price:219.99,image:'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=11" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500" alt="Torneira Monocomando Lavatório Level Bica Alta Cromada">
+            <span class="product-card__badge badge badge--sale">Premium</span>
+            <button class="product-card__wishlist" data-id="12" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Torneira Monocomando Lavatório Level Bica Alta Cromada</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 1.128,62</span>
+              <span class="product-card__price-original">R$ 1.264,05</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 112,86 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'12',name:'Torneira Monocomando Lavatório Level Bica Alta Cromada',price:1128.62,image:'https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=12" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500" alt="Torneira Banheiro Monocomando Preta Estilo Deca">
+            <button class="product-card__wishlist" data-id="13" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Torneira Banheiro Monocomando Preta Estilo Deca</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 159,90</span>
+              <span class="product-card__price-original">R$ 179,09</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 15,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'13',name:'Torneira Banheiro Monocomando Preta Estilo Deca',price:159.9,image:'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=13" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500" alt="Torneira Monocomando Cascata Lavatório/Lavabo Cromada">
+            <button class="product-card__wishlist" data-id="14" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Torneira Monocomando Cascata Lavatório/Lavabo Cromada</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 189,90</span>
+              <span class="product-card__price-original">R$ 212,69</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 18,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'14',name:'Torneira Monocomando Cascata Lavatório/Lavabo Cromada',price:189.9,image:'https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=14" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500" alt="Torneira Lavatório Monocomando New Edge Ouro Polido">
+            <span class="product-card__badge badge badge--sale">Premium</span>
+            <button class="product-card__wishlist" data-id="15" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Torneira Lavatório Monocomando New Edge Ouro Polido</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 2.999,90</span>
+              <span class="product-card__price-original">R$ 3.359,89</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 299,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'15',name:'Torneira Lavatório Monocomando New Edge Ouro Polido',price:2999.9,image:'https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=15" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500" alt="Torneira Genova Bica Móvel 1/4 Volta Cromada">
+            <button class="product-card__wishlist" data-id="16" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Torneira Genova Bica Móvel 1/4 Volta Cromada</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 42,04</span>
+              <span class="product-card__price-original">R$ 47,08</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 4,20 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'16',name:'Torneira Genova Bica Móvel 1/4 Volta Cromada',price:42.04,image:'https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=16" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500" alt="Acabamento Monocomando Chuveiro Quadrado Cromado">
+            <button class="product-card__wishlist" data-id="17" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Acabamento Monocomando Chuveiro Quadrado Cromado</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 180,41</span>
+              <span class="product-card__price-original">R$ 202,06</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 18,04 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'17',name:'Acabamento Monocomando Chuveiro Quadrado Cromado',price:180.41,image:'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=17" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500" alt="Torneira Banheiro Monocomando Grafite Escovado">
+            <span class="product-card__badge badge badge--sale">Premium</span>
+            <button class="product-card__wishlist" data-id="18" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Torneira Banheiro Monocomando Grafite Escovado</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 1.769,90</span>
+              <span class="product-card__price-original">R$ 1.982,29</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 176,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'18',name:'Torneira Banheiro Monocomando Grafite Escovado',price:1769.9,image:'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=18" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500" alt="Torneira Lavabo Bica Alta Monocomando Madeira">
+            <button class="product-card__wishlist" data-id="19" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Torneira Lavabo Bica Alta Monocomando Madeira</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 159,90</span>
+              <span class="product-card__price-original">R$ 179,09</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 15,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'19',name:'Torneira Lavabo Bica Alta Monocomando Madeira',price:159.9,image:'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=19" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="torneiras-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500" alt="Torneira Banheiro Monocomando Docol Doc Preto/Cromado">
+            <button class="product-card__wishlist" data-id="20" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Torneiras - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Torneira Banheiro Monocomando Docol Doc Preto/Cromado</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 799,00</span>
+              <span class="product-card__price-original">R$ 894,88</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 79,90 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'20',name:'Torneira Banheiro Monocomando Docol Doc Preto/Cromado',price:799.0,image:'https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=20" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500" alt="Cuba Cozinha Gourmet Embutir Inox 304 50x40x20cm">
+            <button class="product-card__wishlist" data-id="21" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Cozinha</p>
+            <h3 class="product-card__name">Cuba Cozinha Gourmet Embutir Inox 304 50x40x20cm</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 205,78</span>
+              <span class="product-card__price-original">R$ 230,47</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 20,58 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'21',name:'Cuba Cozinha Gourmet Embutir Inox 304 50x40x20cm',price:205.78,image:'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=21" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500" alt="Cuba Cozinha Sobrepor Franke Inox Bell 61x48">
+            <span class="product-card__badge badge badge--sale">Premium</span>
+            <button class="product-card__wishlist" data-id="22" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Cozinha</p>
+            <h3 class="product-card__name">Cuba Cozinha Sobrepor Franke Inox Bell 61x48</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 1.589,00</span>
+              <span class="product-card__price-original">R$ 1.779,68</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 158,90 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'22',name:'Cuba Cozinha Sobrepor Franke Inox Bell 61x48',price:1589.0,image:'https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=22" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500" alt="Cuba Cozinha Embutir Tramontina Dritta Pro 50x40">
+            <span class="product-card__badge badge badge--sale">Premium</span>
+            <button class="product-card__wishlist" data-id="23" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Cozinha</p>
+            <h3 class="product-card__name">Cuba Cozinha Embutir Tramontina Dritta Pro 50x40</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 1.176,44</span>
+              <span class="product-card__price-original">R$ 1.317,61</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 117,64 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'23',name:'Cuba Cozinha Embutir Tramontina Dritta Pro 50x40',price:1176.44,image:'https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=23" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500" alt="Pia Cozinha Granito Prata 1,20m Ocre">
+            <button class="product-card__wishlist" data-id="24" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Cozinha</p>
+            <h3 class="product-card__name">Pia Cozinha Granito Prata 1,20m Ocre</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 449,90</span>
+              <span class="product-card__price-original">R$ 503,89</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 44,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'24',name:'Pia Cozinha Granito Prata 1,20m Ocre',price:449.9,image:'https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=24" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500" alt="Pia Cozinha Granito Prata 1,50m Verde Ubatuba">
+            <button class="product-card__wishlist" data-id="25" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Cozinha</p>
+            <h3 class="product-card__name">Pia Cozinha Granito Prata 1,50m Verde Ubatuba</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 599,90</span>
+              <span class="product-card__price-original">R$ 671,89</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 59,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'25',name:'Pia Cozinha Granito Prata 1,50m Verde Ubatuba',price:599.9,image:'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=25" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500" alt="Cuba Cozinha Gourmet Pia Inox com Acessórios">
+            <button class="product-card__wishlist" data-id="26" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Cozinha</p>
+            <h3 class="product-card__name">Cuba Cozinha Gourmet Pia Inox com Acessórios</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 364,70</span>
+              <span class="product-card__price-original">R$ 408,46</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 36,47 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'26',name:'Cuba Cozinha Gourmet Pia Inox com Acessórios',price:364.7,image:'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=26" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500" alt="Cuba Cozinha Sobrepor Franke Smart 86x50 Dupla">
+            <span class="product-card__badge badge badge--sale">Premium</span>
+            <button class="product-card__wishlist" data-id="27" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Cozinha</p>
+            <h3 class="product-card__name">Cuba Cozinha Sobrepor Franke Smart 86x50 Dupla</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 2.199,00</span>
+              <span class="product-card__price-original">R$ 2.462,88</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 219,90 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'27',name:'Cuba Cozinha Sobrepor Franke Smart 86x50 Dupla',price:2199.0,image:'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=27" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500" alt="Cuba Embutir Tramontina Inox 304 34x40cm">
+            <button class="product-card__wishlist" data-id="28" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Cozinha</p>
+            <h3 class="product-card__name">Cuba Embutir Tramontina Inox 304 34x40cm</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 205,78</span>
+              <span class="product-card__price-original">R$ 230,47</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 20,58 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'28',name:'Cuba Embutir Tramontina Inox 304 34x40cm',price:205.78,image:'https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=28" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500" alt="Pia Cozinha Sintética Standard 1,50m Preta">
+            <button class="product-card__wishlist" data-id="29" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Cozinha</p>
+            <h3 class="product-card__name">Pia Cozinha Sintética Standard 1,50m Preta</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 289,90</span>
+              <span class="product-card__price-original">R$ 324,69</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 28,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'29',name:'Pia Cozinha Sintética Standard 1,50m Preta',price:289.9,image:'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=29" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-cozinha">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500" alt="Cuba Cozinha Granito Pitaya 120cm Cuba Inox Dupla">
+            <span class="product-card__badge badge badge--sale">Premium</span>
+            <button class="product-card__wishlist" data-id="30" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Cozinha</p>
+            <h3 class="product-card__name">Cuba Cozinha Granito Pitaya 120cm Cuba Inox Dupla</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 2.198,90</span>
+              <span class="product-card__price-original">R$ 2.462,77</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 219,89 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'30',name:'Cuba Cozinha Granito Pitaya 120cm Cuba Inox Dupla',price:2198.9,image:'https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=30" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500" alt="Cuba Banheiro Apoio Quadrada 350x350 Branca">
+            <button class="product-card__wishlist" data-id="31" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Cuba Banheiro Apoio Quadrada 350x350 Branca</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 340,03</span>
+              <span class="product-card__price-original">R$ 380,83</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 34,00 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'31',name:'Cuba Banheiro Apoio Quadrada 350x350 Branca',price:340.03,image:'https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=31" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500" alt="Cuba Banheiro Embutir Oval 39x30cm Branca">
+            <button class="product-card__wishlist" data-id="32" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Cuba Banheiro Embutir Oval 39x30cm Branca</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 105,20</span>
+              <span class="product-card__price-original">R$ 117,82</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 10,52 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'32',name:'Cuba Banheiro Embutir Oval 39x30cm Branca',price:105.2,image:'https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=32" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500" alt="Cuba Banheiro Apoio Oval 450x400mm Design D5 Branca">
+            <button class="product-card__wishlist" data-id="33" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Cuba Banheiro Apoio Oval 450x400mm Design D5 Branca</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 356,50</span>
+              <span class="product-card__price-original">R$ 399,28</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 35,65 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'33',name:'Cuba Banheiro Apoio Oval 450x400mm Design D5 Branca',price:356.5,image:'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=33" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500" alt="Cuba Banheiro Sobrepor Retangular 39x31cm Branca">
+            <button class="product-card__wishlist" data-id="34" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Cuba Banheiro Sobrepor Retangular 39x31cm Branca</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 179,24</span>
+              <span class="product-card__price-original">R$ 200,75</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 17,92 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'34',name:'Cuba Banheiro Sobrepor Retangular 39x31cm Branca',price:179.24,image:'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=34" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500" alt="Cuba Banheiro Apoio 350x350 Sem Mesa Stone">
+            <button class="product-card__wishlist" data-id="35" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Cuba Banheiro Apoio 350x350 Sem Mesa Stone</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 356,50</span>
+              <span class="product-card__price-original">R$ 399,28</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 35,65 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'35',name:'Cuba Banheiro Apoio 350x350 Sem Mesa Stone',price:356.5,image:'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=35" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500" alt="Cuba Banheiro Inox 40x34x12cm Tramontina">
+            <button class="product-card__wishlist" data-id="36" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Cuba Banheiro Inox 40x34x12cm Tramontina</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 667,45</span>
+              <span class="product-card__price-original">R$ 747,54</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 66,75 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'36',name:'Cuba Banheiro Inox 40x34x12cm Tramontina',price:667.45,image:'https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=36" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500" alt="Cuba Lavatório Coluna Suspensa Acesso Plus Branca">
+            <button class="product-card__wishlist" data-id="37" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Cuba Lavatório Coluna Suspensa Acesso Plus Branca</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 289,90</span>
+              <span class="product-card__price-original">R$ 324,69</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 28,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'37',name:'Cuba Lavatório Coluna Suspensa Acesso Plus Branca',price:289.9,image:'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=37" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500" alt="Cuba Banheiro Apoio Oval 450x400 Matte Black">
+            <button class="product-card__wishlist" data-id="38" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Cuba Banheiro Apoio Oval 450x400 Matte Black</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 356,50</span>
+              <span class="product-card__price-original">R$ 399,28</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 35,65 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'38',name:'Cuba Banheiro Apoio Oval 450x400 Matte Black',price:356.5,image:'https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=38" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500" alt="Cuba Banheiro Apoio Q6 Quadrada com Mesa para Metal">
+            <button class="product-card__wishlist" data-id="39" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Cuba Banheiro Apoio Q6 Quadrada com Mesa para Metal</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 231,72</span>
+              <span class="product-card__price-original">R$ 259,53</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 23,17 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'39',name:'Cuba Banheiro Apoio Q6 Quadrada com Mesa para Metal',price:231.72,image:'https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=39" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="cubas-banheiro">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500" alt="Cuba Banheiro Apoio Oval 450x400 Beige">
+            <button class="product-card__wishlist" data-id="40" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Cubas e Pias - Banheiro/Lavabo</p>
+            <h3 class="product-card__name">Cuba Banheiro Apoio Oval 450x400 Beige</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 356,50</span>
+              <span class="product-card__price-original">R$ 399,28</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 35,65 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'40',name:'Cuba Banheiro Apoio Oval 450x400 Beige',price:356.5,image:'https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=40" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500" alt="Chuveiro Elétrico Lorenzetti Advanced Multitemperaturas 7500W">
+            <button class="product-card__wishlist" data-id="41" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Chuveiro Elétrico Lorenzetti Advanced Multitemperaturas 7500W</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 122,32</span>
+              <span class="product-card__price-original">R$ 137,00</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 12,23 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'41',name:'Chuveiro Elétrico Lorenzetti Advanced Multitemperaturas 7500W',price:122.32,image:'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=41" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500" alt="Chuveiro Elétrico Corona 5400W 220V">
+            <button class="product-card__wishlist" data-id="42" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Chuveiro Elétrico Corona 5400W 220V</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 77,62</span>
+              <span class="product-card__price-original">R$ 86,93</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 7,76 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'42',name:'Chuveiro Elétrico Corona 5400W 220V',price:77.62,image:'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=42" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500" alt="Chuveiro Ducha Lorenzetti Top Jet Turbo Multi Temperaturas">
+            <button class="product-card__wishlist" data-id="43" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Chuveiro Ducha Lorenzetti Top Jet Turbo Multi Temperaturas</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 207,99</span>
+              <span class="product-card__price-original">R$ 232,95</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 20,80 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'43',name:'Chuveiro Ducha Lorenzetti Top Jet Turbo Multi Temperaturas',price:207.99,image:'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=43" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500" alt="Chuveiro Ducha Loren Shower Eletrônica Lorenzetti">
+            <button class="product-card__wishlist" data-id="44" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Chuveiro Ducha Loren Shower Eletrônica Lorenzetti</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 207,99</span>
+              <span class="product-card__price-original">R$ 232,95</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 20,80 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'44',name:'Chuveiro Ducha Loren Shower Eletrônica Lorenzetti',price:207.99,image:'https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=44" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500" alt="Chuveiro Elétrico Lorenzetti Acqua Century 5500W 127V">
+            <button class="product-card__wishlist" data-id="45" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Chuveiro Elétrico Lorenzetti Acqua Century 5500W 127V</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 271,16</span>
+              <span class="product-card__price-original">R$ 303,70</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 27,12 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'45',name:'Chuveiro Elétrico Lorenzetti Acqua Century 5500W 127V',price:271.16,image:'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=45" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500" alt="Chuveiro Ducha Corona Gorducha 4T 5700W 220V">
+            <button class="product-card__wishlist" data-id="46" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Chuveiro Ducha Corona Gorducha 4T 5700W 220V</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 71,91</span>
+              <span class="product-card__price-original">R$ 80,54</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 7,19 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'46',name:'Chuveiro Ducha Corona Gorducha 4T 5700W 220V',price:71.91,image:'https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=46" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500" alt="Chuveiro Elétrico Lorenzetti Bella Ducha 4T 6800W 220V">
+            <button class="product-card__wishlist" data-id="47" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Chuveiro Elétrico Lorenzetti Bella Ducha 4T 6800W 220V</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 106,86</span>
+              <span class="product-card__price-original">R$ 119,68</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 10,69 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'47',name:'Chuveiro Elétrico Lorenzetti Bella Ducha 4T 6800W 220V',price:106.86,image:'https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=47" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500" alt="Chuveiro Ducha Hydra Corona Minha Ducha 5500W 127V">
+            <button class="product-card__wishlist" data-id="48" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Chuveiro Ducha Hydra Corona Minha Ducha 5500W 127V</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 757,99</span>
+              <span class="product-card__price-original">R$ 848,95</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 75,80 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'48',name:'Chuveiro Ducha Hydra Corona Minha Ducha 5500W 127V',price:757.99,image:'https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=48" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500" alt="Chuveiro Acqua Plus Standard Deca Cromado">
+            <button class="product-card__wishlist" data-id="49" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Chuveiro Acqua Plus Standard Deca Cromado</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 469,91</span>
+              <span class="product-card__price-original">R$ 526,30</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 46,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'49',name:'Chuveiro Acqua Plus Standard Deca Cromado',price:469.91,image:'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=49" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500" alt="Chuveiro Ducha Higiênica Preta Luxo com Válvula">
+            <button class="product-card__wishlist" data-id="50" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Chuveiro Ducha Higiênica Preta Luxo com Válvula</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 224,71</span>
+              <span class="product-card__price-original">R$ 251,68</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 22,47 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'50',name:'Chuveiro Ducha Higiênica Preta Luxo com Válvula',price:224.71,image:'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=50" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500" alt="Chuveiro Resort De Parede Estilo Deca Cromado">
+            <button class="product-card__wishlist" data-id="51" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Chuveiro Resort De Parede Estilo Deca Cromado</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 399,90</span>
+              <span class="product-card__price-original">R$ 447,89</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 39,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'51',name:'Chuveiro Resort De Parede Estilo Deca Cromado',price:399.9,image:'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=51" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500" alt="Ducha Eletrônica Acqua Duo Preta Cromada 7800W 220V">
+            <button class="product-card__wishlist" data-id="52" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Ducha Eletrônica Acqua Duo Preta Cromada 7800W 220V</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 899,00</span>
+              <span class="product-card__price-original">R$ 1.006,88</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 89,90 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'52',name:'Ducha Eletrônica Acqua Duo Preta Cromada 7800W 220V',price:899.0,image:'https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=52" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500" alt="Chuveiro Retangular De Parede 26,5cm Summer Gold">
+            <span class="product-card__badge badge badge--sale">Premium</span>
+            <button class="product-card__wishlist" data-id="53" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Chuveiro Retangular De Parede 26,5cm Summer Gold</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 1.299,00</span>
+              <span class="product-card__price-original">R$ 1.454,88</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 129,90 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'53',name:'Chuveiro Retangular De Parede 26,5cm Summer Gold',price:1299.0,image:'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=53" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500" alt="Chuveiro Retangular De Parede 26,5cm Black Matte">
+            <span class="product-card__badge badge badge--sale">Premium</span>
+            <button class="product-card__wishlist" data-id="54" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Chuveiro Retangular De Parede 26,5cm Black Matte</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 1.299,00</span>
+              <span class="product-card__price-original">R$ 1.454,88</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 129,90 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'54',name:'Chuveiro Retangular De Parede 26,5cm Black Matte',price:1299.0,image:'https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=54" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500" alt="Kit Chuveiro Parede 12,4cm com Desviador e Ducha Manual Cromado">
+            <button class="product-card__wishlist" data-id="55" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Kit Chuveiro Parede 12,4cm com Desviador e Ducha Manual Cromado</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 899,00</span>
+              <span class="product-card__price-original">R$ 1.006,88</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 89,90 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'55',name:'Kit Chuveiro Parede 12,4cm com Desviador e Ducha Manual Cromado',price:899.0,image:'https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=55" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500" alt="Chuveiro Ducha Lorenzetti Maxi Ducha Ultra Branca">
+            <button class="product-card__wishlist" data-id="56" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Chuveiro Ducha Lorenzetti Maxi Ducha Ultra Branca</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 99,97</span>
+              <span class="product-card__price-original">R$ 111,97</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 10,00 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'56',name:'Chuveiro Ducha Lorenzetti Maxi Ducha Ultra Branca',price:99.97,image:'https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=56" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500" alt="Cano para Chuveiro Universal Corona">
+            <button class="product-card__wishlist" data-id="57" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Cano para Chuveiro Universal Corona</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 39,90</span>
+              <span class="product-card__price-original">R$ 44,69</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 3,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'57',name:'Cano para Chuveiro Universal Corona',price:39.9,image:'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=57" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500" alt="Resistência Chuveiro Duchinha Corona 220V 5200W">
+            <button class="product-card__wishlist" data-id="58" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Resistência Chuveiro Duchinha Corona 220V 5200W</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 57,00</span>
+              <span class="product-card__price-original">R$ 63,84</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 5,70 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'58',name:'Resistência Chuveiro Duchinha Corona 220V 5200W',price:57.0,image:'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=58" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="chuveiros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500" alt="Kit 5 Resistências Corona SS Duchinha">
+            <button class="product-card__wishlist" data-id="59" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Chuveiros/Duchas</p>
+            <h3 class="product-card__name">Kit 5 Resistências Corona SS Duchinha</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 57,00</span>
+              <span class="product-card__price-original">R$ 63,84</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 5,70 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'59',name:'Kit 5 Resistências Corona SS Duchinha',price:57.0,image:'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=59" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="registros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500" alt="Válvula Esfera Latão 1/2\"">
+            <button class="product-card__wishlist" data-id="60" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Registros/Válvulas</p>
+            <h3 class="product-card__name">Válvula Esfera Latão 1/2"</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 29,90</span>
+              <span class="product-card__price-original">R$ 33,49</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 2,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'60',name:'Válvula Esfera Latão 1/2\"',price:29.9,image:'https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=60" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="registros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500" alt="Acabamento Registro Base Celite 1/2\" 3/4\" 1\" Cross Cromado">
+            <button class="product-card__wishlist" data-id="61" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Registros/Válvulas</p>
+            <h3 class="product-card__name">Acabamento Registro Base Celite 1/2" 3/4" 1" Cross Cromado</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 89,90</span>
+              <span class="product-card__price-original">R$ 100,69</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 8,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'61',name:'Acabamento Registro Base Celite 1/2\" 3/4\" 1\" Cross Cromado',price:89.9,image:'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=61" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="registros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500" alt="Acabamento Registro Base Celite 1/2\" 3/4\" 1\" Lix Cromado">
+            <button class="product-card__wishlist" data-id="62" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Registros/Válvulas</p>
+            <h3 class="product-card__name">Acabamento Registro Base Celite 1/2" 3/4" 1" Lix Cromado</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 89,90</span>
+              <span class="product-card__price-original">R$ 100,69</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 8,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'62',name:'Acabamento Registro Base Celite 1/2\" 3/4\" 1\" Lix Cromado',price:89.9,image:'https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=62" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="registros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500" alt="Válvula de Retenção Vertical Latão 1/2\"">
+            <button class="product-card__wishlist" data-id="63" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Registros/Válvulas</p>
+            <h3 class="product-card__name">Válvula de Retenção Vertical Latão 1/2"</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 34,90</span>
+              <span class="product-card__price-original">R$ 39,09</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 3,49 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'63',name:'Válvula de Retenção Vertical Latão 1/2\"',price:34.9,image:'https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=63" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="registros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500" alt="Registro Gaveta com Bolsa J. Elástica 1\"">
+            <button class="product-card__wishlist" data-id="64" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Registros/Válvulas</p>
+            <h3 class="product-card__name">Registro Gaveta com Bolsa J. Elástica 1"</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 49,90</span>
+              <span class="product-card__price-original">R$ 55,89</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 4,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'64',name:'Registro Gaveta com Bolsa J. Elástica 1\"',price:49.9,image:'https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=64" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="registros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500" alt="Acabamento Registro Celite Lotus Cromado">
+            <button class="product-card__wishlist" data-id="65" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Registros/Válvulas</p>
+            <h3 class="product-card__name">Acabamento Registro Celite Lotus Cromado</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 129,90</span>
+              <span class="product-card__price-original">R$ 145,49</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 12,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'65',name:'Acabamento Registro Celite Lotus Cromado',price:129.9,image:'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=65" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="registros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500" alt="Válvula Filtro Y Latão 1/2\" com Tela Inox">
+            <button class="product-card__wishlist" data-id="66" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Registros/Válvulas</p>
+            <h3 class="product-card__name">Válvula Filtro Y Latão 1/2" com Tela Inox</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 79,90</span>
+              <span class="product-card__price-original">R$ 89,49</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 7,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'66',name:'Válvula Filtro Y Latão 1/2\" com Tela Inox',price:79.9,image:'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=66" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="registros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500" alt="Acabamento Registro Flow Cromado 1/2\" 3/4\" 1\"">
+            <button class="product-card__wishlist" data-id="67" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Registros/Válvulas</p>
+            <h3 class="product-card__name">Acabamento Registro Flow Cromado 1/2" 3/4" 1"</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 69,90</span>
+              <span class="product-card__price-original">R$ 78,29</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 6,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'67',name:'Acabamento Registro Flow Cromado 1/2\" 3/4\" 1\"',price:69.9,image:'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=67" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="registros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500" alt="Válvula de Retenção Horizontal Latão 3/4\"">
+            <button class="product-card__wishlist" data-id="68" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Registros/Válvulas</p>
+            <h3 class="product-card__name">Válvula de Retenção Horizontal Latão 3/4"</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 39,90</span>
+              <span class="product-card__price-original">R$ 44,69</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 3,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'68',name:'Válvula de Retenção Horizontal Latão 3/4\"',price:39.9,image:'https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=68" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="registros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500" alt="Acabamento Registro Base Celite 1.1/4\" 1.1/2\" Cross Cromado">
+            <button class="product-card__wishlist" data-id="69" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Registros/Válvulas</p>
+            <h3 class="product-card__name">Acabamento Registro Base Celite 1.1/4" 1.1/2" Cross Cromado</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 119,90</span>
+              <span class="product-card__price-original">R$ 134,29</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 11,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'69',name:'Acabamento Registro Base Celite 1.1/4\" 1.1/2\" Cross Cromado',price:119.9,image:'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=69" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="registros">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500" alt="Válvula Esfera Latão 3/4\"">
+            <button class="product-card__wishlist" data-id="70" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Metais Sanitários - Registros/Válvulas</p>
+            <h3 class="product-card__name">Válvula Esfera Latão 3/4"</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 34,90</span>
+              <span class="product-card__price-original">R$ 39,09</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 3,49 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'70',name:'Válvula Esfera Latão 3/4\"',price:34.9,image:'https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=70" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="acessorios">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500" alt="Kit Acessórios Banheiro Inox 6 Peças Cromado">
+            <button class="product-card__wishlist" data-id="71" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Acessórios - Banheiro</p>
+            <h3 class="product-card__name">Kit Acessórios Banheiro Inox 6 Peças Cromado</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 188,03</span>
+              <span class="product-card__price-original">R$ 210,59</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 18,80 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'71',name:'Kit Acessórios Banheiro Inox 6 Peças Cromado',price:188.03,image:'https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=71" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="acessorios">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500" alt="Kit Acessórios Banheiro Lavabo 4 Peças Aço Inox 304">
+            <button class="product-card__wishlist" data-id="72" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Acessórios - Banheiro</p>
+            <h3 class="product-card__name">Kit Acessórios Banheiro Lavabo 4 Peças Aço Inox 304</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 249,90</span>
+              <span class="product-card__price-original">R$ 279,89</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 24,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'72',name:'Kit Acessórios Banheiro Lavabo 4 Peças Aço Inox 304',price:249.9,image:'https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=72" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="acessorios">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500" alt="Kit Acessórios Banheiro Luxo 6 Peças Preto Fosco">
+            <button class="product-card__wishlist" data-id="73" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Acessórios - Banheiro</p>
+            <h3 class="product-card__name">Kit Acessórios Banheiro Luxo 6 Peças Preto Fosco</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 224,71</span>
+              <span class="product-card__price-original">R$ 251,68</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 22,47 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'73',name:'Kit Acessórios Banheiro Luxo 6 Peças Preto Fosco',price:224.71,image:'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=73" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="acessorios">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500" alt="Kit Acessórios Banheiro 4 Peças Cromado Moderno">
+            <button class="product-card__wishlist" data-id="74" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Acessórios - Banheiro</p>
+            <h3 class="product-card__name">Kit Acessórios Banheiro 4 Peças Cromado Moderno</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 129,90</span>
+              <span class="product-card__price-original">R$ 145,49</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 12,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'74',name:'Kit Acessórios Banheiro 4 Peças Cromado Moderno',price:129.9,image:'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=74" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="acessorios">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500" alt="Kit Acessórios Banheiro 6 Peças Bambu e Plástico">
+            <button class="product-card__wishlist" data-id="75" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Acessórios - Banheiro</p>
+            <h3 class="product-card__name">Kit Acessórios Banheiro 6 Peças Bambu e Plástico</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 121,90</span>
+              <span class="product-card__price-original">R$ 136,53</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 12,19 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'75',name:'Kit Acessórios Banheiro 6 Peças Bambu e Plástico',price:121.9,image:'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=75" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="acessorios">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500" alt="Kit Acessórios Banheiro Inox 6 Peças Square Minimalista">
+            <button class="product-card__wishlist" data-id="76" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Acessórios - Banheiro</p>
+            <h3 class="product-card__name">Kit Acessórios Banheiro Inox 6 Peças Square Minimalista</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 289,90</span>
+              <span class="product-card__price-original">R$ 324,69</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 28,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'76',name:'Kit Acessórios Banheiro Inox 6 Peças Square Minimalista',price:289.9,image:'https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=76" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="acessorios">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500" alt="Kit Acessórios Banheiro 6 Peças Master Slim Dupla Face">
+            <button class="product-card__wishlist" data-id="77" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Acessórios - Banheiro</p>
+            <h3 class="product-card__name">Kit Acessórios Banheiro 6 Peças Master Slim Dupla Face</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 199,90</span>
+              <span class="product-card__price-original">R$ 223,89</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 19,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'77',name:'Kit Acessórios Banheiro 6 Peças Master Slim Dupla Face',price:199.9,image:'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=77" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="acessorios">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500" alt="Kit Acessórios Banheiro Lavabo Conjunto Porta Shampoo Inox">
+            <button class="product-card__wishlist" data-id="78" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Acessórios - Banheiro</p>
+            <h3 class="product-card__name">Kit Acessórios Banheiro Lavabo Conjunto Porta Shampoo Inox</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 89,90</span>
+              <span class="product-card__price-original">R$ 100,69</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 8,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'78',name:'Kit Acessórios Banheiro Lavabo Conjunto Porta Shampoo Inox',price:89.9,image:'https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=78" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="acessorios">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500" alt="Lixeira Banheiro 5L com Tampa Soft Close">
+            <button class="product-card__wishlist" data-id="79" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Acessórios - Banheiro</p>
+            <h3 class="product-card__name">Lixeira Banheiro 5L com Tampa Soft Close</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 79,90</span>
+              <span class="product-card__price-original">R$ 89,49</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 7,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'79',name:'Lixeira Banheiro 5L com Tampa Soft Close',price:79.9,image:'https://images.unsplash.com/photo-1604014237800-1c9102c219b0?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=79" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="acessorios">
+          <div class="product-card__img">
+            <img src="https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500" alt="Kit Acessórios Cozinha Escorredor Louça Inox + Dispenser">
+            <button class="product-card__wishlist" data-id="80" aria-label="Favoritar">♥</button>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Acessórios - Cozinha</p>
+            <h3 class="product-card__name">Kit Acessórios Cozinha Escorredor Louça Inox + Dispenser</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">R$ 149,90</span>
+              <span class="product-card__price-original">R$ 167,89</span>
+            </div>
+            <p class="product-card__price-installment">10x de R$ 14,99 sem juros</p>
+          </div>
+          <div class="product-card__actions">
+            <button class="btn btn--primary" onclick="addToCart({id:'80',name:'Kit Acessórios Cozinha Escorredor Louça Inox + Dispenser',price:149.9,image:'https://images.unsplash.com/photo-1620626012053-1a1c866141a1?w=500',qty:1})">Adicionar</button>
+            <a href="product.html?id=80" class="btn btn--outline">Ver</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="logo">VET<span>RA</span></a>
+          <p>Metais sanitários premium para quem não aceita menos. Qualidade inquestionável, preço justo, entrega rápida.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Loja</h4>
+          <a href="shop.html">Todos os Produtos</a>
+          <a href="shop.html">Torneiras</a>
+          <a href="shop.html">Cubas</a>
+          <a href="shop.html">Chuveiros</a>
+        </div>
+        <div class="footer__links">
+          <h4>Institucional</h4>
+          <a href="about.html">Sobre</a>
+          <a href="contact.html">Contato</a>
+          <a href="#">Política de Troca</a>
+          <a href="#">Privacidade</a>
+        </div>
+        <div class="footer__links">
+          <h4>Redes</h4>
+          <a href="#">Instagram</a>
+          <a href="#">TikTok</a>
+          <a href="#">YouTube</a>
+          <a href="#">Twitter/X</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Vetra Metais Sanitários. Todos os direitos reservados.</p>
+        <p>Feito com 🔥 no Brasil</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="Voltar ao topo">↑</button>
+  <script src="js/app.js"></script>
+</body>
+</html>
